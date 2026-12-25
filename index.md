@@ -4,7 +4,7 @@ title: "Eight Hour Moth: Privacy & Contact"
 
 # Eight Hour Moth: Privacy Policy
 
-Version 1.0. Effective 25 December 2026.
+Version 1.0. Effective 26 December 2026.
 
 Eight Hour Moth is an art app for iPhone. You take one photo, and a moth eats it over eight hours.
 
@@ -12,13 +12,13 @@ Eight Hour Moth is an art app for iPhone. You take one photo, and a moth eats it
 
 - The app has no accounts, ads, analytics or tracking.
 - The app does not send your photos or any other data to us or to anyone else. It has no network code of its own.
-- The photo you take is deleted after the moth has finished. What is left stays in the app until you delete it.
+- The photo you take is destroyed: eaten parts are removed while the moth eats, and the rest of the stored photo is deleted after it has finished. The final picture stays in the app until you delete it.
 
 ## What the app keeps on your iPhone
 
 **The photo you take.** It comes from the camera. The app never reads your photo library. Before you confirm, the photo is held only in memory. When you confirm, the app crops it, removes information such as location and camera details, and keeps it in its private storage. It is marked to be left out of iCloud Backup and computer backups. It is not added to Photos.
 
-**When the photo is deleted.** After the eight hours, the app makes the final picture, checks that it was saved correctly, and then deletes the photo. This happens the first time the app runs after the eight hours: when you open it, or when you tap Look. Until then the photo is still in the app's private storage. If saving the final picture fails, the photo is kept so that the app can try again.
+**When the photo is deleted.** While the moth eats, the app removes the eaten parts from the stored photo each time you open the app or tap Look. After the eight hours, the app makes the final picture, checks that it was saved correctly, and then deletes what was left of the stored photo. This happens the first time the app runs after the eight hours: when you open it, or when you tap Look. Until then the stored photo, without the parts already removed, is still in the app's private storage. If saving the final picture fails, the photo is kept so that the app can try again.
 
 **What the moth left.** Each final picture (your photo with holes in it) is kept in the app until you delete it, together with its date and a few technical values that describe the meal. **These pictures are part of your iPhone's backups, including iCloud Backup, if you use backups.** Apple handles those backups.
 
